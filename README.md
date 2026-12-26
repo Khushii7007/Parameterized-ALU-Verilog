@@ -1,64 +1,78 @@
 # Parameterized Arithmetic Logic Unit (ALU)
 
-* About:-
+## 1. Project Overview
 
-I built this project to learn how an Arithmetic Logic Unit (ALU) works and to get more comfortable with Verilog HDL. The ALU is parameterized, which means the bit width can be changed without rewriting the whole design. For this project, I tested it with a 4-bit configuration.
+This project implements a parameterized Arithmetic Logic Unit (ALU) using Verilog HDL.
 
-The ALU performs basic arithmetic, logical, shift, and comparison operations. I also added status flags to check the result of each operation during simulation.
+The ALU performs arithmetic, logical, shift and comparison operations. The design is parameterized, allowing the data width to be modified without rewriting the RTL code.
 
-* Operations:-
+The design was tested using a 4-bit configuration.
 
- 000  AND 
- 001  OR 
- 010  XOR 
- 011  Addition 
- 100  Subtraction 
- 101  Left Shift 
- 110  Right Shift 
- 111  Less Than Comparison 
+## 2. Features
 
-* Status Flags:-
+- Parameterized data width.
+- Eight arithmetic and logical operations.
+- Carry, Zero, Negative and Overflow status flags.
+- Combinational RTL design.
+- Testbench-based functional verification.
 
-The ALU generates these flags:
+## 3. Supported Operations
 
--> Carry
--> Zero
--> Negative
--> Overflow
+| Opcode | Operation |
+|:---:|---|
+| 000 | AND |
+| 001 | OR |
+| 010 | XOR |
+| 011 | Addition |
+| 100 | Subtraction |
+| 101 | Left Shift |
+| 110 | Right Shift |
+| 111 | Less Than Comparison |
 
-* Tools Used:-
+## 4. Status Flags
 
--> Verilog HDL
--> Xilinx Vivado
--> Vivado Simulator
+The ALU generates four status flags:
 
-* Files:-
+- **Carry:** Indicates carry-out from arithmetic operations.
+- **Zero:** Indicates whether the result is zero.
+- **Negative:** Indicates a negative result.
+- **Overflow:** Indicates signed arithmetic overflow.
 
--> 'parameterized_alu.v' – ALU design
--> 'parameterized_alu_tb.v' – Testbench used for simulation
+## 5. Tools and Technologies
 
-* Simulation:-
+- Verilog HDL
+- Xilinx Vivado
+- Vivado Simulator
 
-I verified the design by writing a testbench and checking the outputs in the Vivado waveform. Different input combinations were tested to make sure each operation produced the expected result.
+## 6. Design and Verification
 
+The ALU was implemented using parameterized Verilog modules.
 
-* What I Learned:-
+A dedicated testbench was developed to verify the functionality of different operations using various input combinations.
 
-Working on this project helped me understand:
+The output values and status flags were checked through Vivado simulation waveforms.
 
--> Parameterized modules in Verilog
--> Combinational circuit design
--> Arithmetic and logical operations
--> Status flags like Carry, Zero, Negative, and Overflow
--> Writing testbenches
--> Debugging with Vivado waveforms
+## 7. Learning Outcomes
 
-One part that took some time to understand was the difference between the Carry flag and the Overflow flag. Going through different test cases and checking the waveforms made the behavior much clearer.
+Through this project, I gained experience in:
 
-* Future Improvements:-
+- Parameterized RTL design.
+- Combinational circuit implementation.
+- Arithmetic and logical operations.
+- Status flag generation.
+- Verilog testbench development.
+- Functional verification and waveform debugging.
 
-I would like to add a few more operations in the future, such as multiplication, division, and rotate operations. I also plan to implement this design on an FPGA board.
+## 8. Future Improvements
 
-~ Author
+- Add multiplication and division operations.
+- Implement rotate operations.
+- Explore FPGA implementation.
 
-Khushi
+## 9. Author
+
+**Khushi**
+
+Electronics and Communication Engineering  
+Birla Institute of Technology, Mesra (Deoghar Campus)
+
